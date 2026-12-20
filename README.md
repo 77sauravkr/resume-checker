@@ -2,6 +2,8 @@
 
 Shows what hiring software reads in a resume, how well it fits a job, and what to fix. Free, no account, and the file never leaves your computer.
 
+**Live:** https://resume-checker-henna-three.vercel.app
+
 ## Run it
 
 Double-click `Start Resume Checker.command` in this folder, or:
